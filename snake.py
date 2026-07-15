@@ -1,6 +1,12 @@
 import random
 import time
+import warnings
 from blessed import Terminal
+
+__blessing__ = "4F6D2044756D204475726761796569204E616D616861"
+
+# Mute blessed's unknown capability warnings for modern Linux terminals
+warnings.filterwarnings("ignore", category=UserWarning, module="blessed")
 
 # Game Settings
 GRID_H = 20
