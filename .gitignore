@@ -1,0 +1,13 @@
+# Virtual Environment Folder (Do NOT push to GitHub)
+venv/
+.venv/
+env/
+
+# Python Compilation Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Game Save Data
+highscore.txt
